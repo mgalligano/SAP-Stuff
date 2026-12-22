@@ -199,22 +199,88 @@ td.appear.post .numbers{animation:reveal .55s .52s both}
 @media(min-aspect-ratio:19/10){.bar{height:calc(4.2 * var(--u))}main{height:calc(100dvh - 4.2 * var(--u) - 1px)}.lead{height:calc(7.4 * var(--u))}.controls{height:calc(4.75 * var(--u))}}
 @media(max-aspect-ratio:8/5){:root{--u:min(1vw,20px)}body{font-size:calc(1.19 * var(--u))}.bar{height:calc(5.3 * var(--u))}main{height:auto}.lead{height:calc(9.3 * var(--u))}.scene{height:calc(22.5 * var(--u));flex:none}.panel{flex:none}thead th{height:calc(3.35 * var(--u))}tbody tr{height:calc(5.87 * var(--u))}.controls{height:calc(6 * var(--u))}td{padding:0 .7em}}
 @media(max-width:850px) and (max-aspect-ratio:4/3){body{font-size:15px}.bar{flex-wrap:wrap;height:auto;gap:10px;padding:12px 0}.tools button{padding:8px}.brand{font-size:18px}nav{width:100%;order:3}nav button{flex:1;padding:10px 2px;font-size:clamp(11px,2.4vw,14px)}nav span{display:none}.lead{display:block;height:auto;padding:.8em 0}h1{font-size:1.6em}#caption{font-size:1em}#options{margin-top:12px}.switch button{flex:1}.scene{height:25vw}.ledger{overflow:auto}table{min-width:760px;font-size:12px}table.five{min-width:985px}th:first-child{position:sticky;left:0;z-index:2;width:128px;padding-left:6px}thead th{height:37px}tbody tr{height:65px}.controls{flex-wrap:wrap;height:auto;gap:10px;padding:14px 0}.footnote{order:-1;flex-basis:100%}.primary{font-size:.91em}.pair button{font-size:.91em}}
+nav button{padding-inline:.88em}
+#fourth{position:relative}
+.fourIntro{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;background:radial-gradient(#dbe4ee 1px,transparent 1.15px) 0 0/19px 19px,linear-gradient(120deg,#fffcf6,#f9fcff 60%,#f1f8ff)}
+.chapters{display:flex;align-items:center;padding:.2em;border:1px solid #d5deeb;background:white;border-radius:.9em}
+.chapters button{padding:.62em 1.26em;font-size:.95em;color:#435b76}
+.chapters [aria-pressed=true]{color:white;background:#183453}
+.treeCard{width:48%;height:96%;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.treeCard+.treeCard{border-left:1px solid #d2deed}
+.treeCard svg{min-height:0;max-width:100%;height:85%;overflow:visible}
+.treeCard h2{color:#1b3658;font-size:1.55em;display:flex;align-items:center;gap:.8em;margin-top:.35em}
+.treeCard h2 small{font-size:.62em;font-weight:400;letter-spacing:-.02em;color:#455f7a}
+#bomStage.solo .treeCard{width:67%}
+#bomStage.solo svg{height:88%}
+#bagStage{gap:4%}.packVisual{width:49%;display:flex;align-items:center;height:90%}.packVisual svg{width:100%;max-height:100%}
+.identity{width:39%;background:white;border:1px solid #ccdaeb;border-radius:1em;padding:1.75em 2em;box-shadow:0 6px 19px #173a6811}
+.kicker{text-transform:uppercase;letter-spacing:.11em;font-size:.87em;color:#78500a;font-weight:700}
+.identity h2{display:flex;justify-content:space-between;font-size:2em;margin:.27em 0;align-items:center}
+.identity h2 span{background:#ffedbb;font-size:.7em;color:#654307;border-radius:.45em;padding:.2em .5em}
+.identity p{font-size:1.08em;color:#445976;line-height:1.45;margin:.45em 0 1em}
+.identity dl{display:grid;grid-template-columns:45% 55%;margin:.65em 0}
+.identity dt,.identity dd{margin:0;padding:.58em 0;border-top:1px solid var(--line);line-height:1.28}
+.identity dt{color:#526a86}.identity dd{font-weight:700;text-align:right}
+.eq{font-size:1.13em;background:#e6f4f0;border-radius:.52em;font-weight:700;color:#01624c;text-align:center;padding:.66em}
+#orderA,#orderB{transition:opacity .28s}
+#intCargo,#intTruck,#cargoNote{transition:transform .75s ease,opacity .26s}
+#intTable th:first-child{width:13.6%;padding-left:.8em}
+#intTable td{padding:0 .69em}
+#intTable th button{font-size:.96em;gap:.38em}
+#intTable .summary small{font-size:.81em}
+#intTable .line{font-size:.91em}
+#intTable .summary strong{font-size:1.34em}
+#intTable .inspect{padding:0;border-radius:.15em;font-size:1em;font-weight:400;color:#365676;text-decoration:underline dotted;text-underline-offset:.18em}
+#intTable .inspect:hover{color:#0d51b8}
+#intTable .stockINT{color:#006950;font-weight:700}
+#intTable .stockINT b{color:inherit}
+#intTable .outflow,#intTable .outflow b{color:#895306;font-weight:700}
+#intTable .fresh{background:#e5f7ef;color:#006c53}
+#intTable .fresh small{color:#006c53}
+#intTable td.warn small{color:#7b4e00}
+#reviewStage{display:flex;flex:1;min-height:0;align-items:stretch}
+#reviewStage table{height:100%;font-size:1.12em}
+#reviewStage th,#reviewStage td{height:auto;padding:.45em 1.2em;line-height:1.3;text-align:left}
+#reviewStage tr{height:auto}
+#reviewStage th:first-child{width:23%}
+#reviewStage thead tr{height:13%}
+#reviewStage thead th{background:#193458;color:white;font-size:1.1em}
+#reviewStage th:last-child{background:#ffe5a0;color:#62420a}
+#reviewStage td:last-child{background:#fffaf0;color:#442f0b}
+#reviewStage tr:first-child th{border-top:0}
+.sheet .matrow{border-bottom:1px solid #dae3ef;display:flex;align-items:center;padding:.75em 0;gap:1em}
+.matrow svg{width:3.9em;height:4.7em;flex:none}
+.matrow span{display:block;color:#546986;font-size:.94em}
+@media(prefers-reduced-motion:no-preference){
+ .treeCard.entering{animation:newtree .6s ease both}
+ .entering .branches{animation:lower .9s .27s both}
+ .entering .mid{animation:mid .4s .8s both}
+ .entering .connect{animation:mid .42s .66s both}
+ @keyframes newtree{from{transform:translateX(-22%);opacity:0}}
+ @keyframes lower{from{transform:translateY(-103px)}}
+ @keyframes mid{from{opacity:0}}
+ #intCargo.filled{animation:filled .85s both}
+ @keyframes filled{from{opacity:0;transform:translate(310px,215px) scale(.5)}to{opacity:1;transform:translate(444px,290px)}}
+ #intCargo.endUse{animation:useINT 1.1s ease-in-out both}
+ @keyframes useINT{from{opacity:1;transform:translate(1213px,293px)}62%{opacity:1}to{opacity:0;transform:translate(1310px,241px)}}
+}
+@media(max-width:850px) and (max-aspect-ratio:4/3){
+ nav{display:grid;grid-template-columns:1fr 1fr}
+ #rawBtn{margin-top:.7em}
+ .chapters{order:-1;width:100%}.chapters button{flex:1;padding:.55em .3em;font-size:.84em}
+ .fourIntro{flex-direction:column;padding:10px 0}
+ .treeCard,.packVisual,.identity,#bomStage.solo .treeCard{width:98%;height:auto}.treeCard+.treeCard{border:0;border-top:1px solid #c8d6e8}
+ .treeCard svg{height:auto;width:100%}.treeCard h2{font-size:1.2em}
+ .identity{padding:1em;font-size:.9em}.identity h2{font-size:1.7em}
+ #intLedger table{min-width:1100px}
+ #reviewStage{overflow:auto}#reviewStage table{font-size:13px;min-width:695px}#reviewStage td,#reviewStage th{padding:1em}
+ #reviewStage th:first-child{width:145px}
+}
+#rawBtn{flex:none;white-space:nowrap}
+#intTable .summary small{font-size:.84em}
 </style></head>
 <body>
-<header><div class="bar">
-<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#122d53" d="M2 25 20 15 38 25 38 29 20 39 2 29Z"/><path fill="#23bbde" d="M2 18 20 8 38 18 38 21 20 31 2 21Z"/><path fill="#165ddd" d="M2 10 20 0 38 10 38 13 20 23 2 13Z"/><path fill="#fff" d="m12 10 8-4.5 8 4.5-8 4.5Z"/></svg>Stock flow</div>
-<nav aria-label="Scenario"><button><span>01</span>Single site</button><button><span>02</span>Two sites</button><button><span>03</span>Delayed takeout</button></nav>
-<div class="tools"><button id="tech" title="Technical details and workshop questions (T)"><i data-i="layers"></i>Technical details</button><button id="full" title="Full screen (F)" aria-label="Full screen"><i data-i="expand"></i></button></div>
-</div></header>
-<main>
-<div class="lead">
-<div id="story" aria-live="polite"><h1 id="headline"></h1><p id="caption"></p></div>
-<div id="options" hidden><strong>When should SAP record consumption?</strong><div class="switch"><button>After receipt</button><button>At bulk use</button></div></div>
-</div>
-<div class="panel">
-<div class="scene"><svg id="world" viewBox="-180 0 1600 365" role="img" aria-labelledby="desc">
-<title id="desc">The journey of 1 kg</title>
-<defs>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
 <linearGradient id="steel"><stop stop-color="#7891a9"/><stop offset=".14" stop-color="#c5d6e5"/><stop offset=".31" stop-color="#f8fcff"/><stop offset=".52" stop-color="#d9e8f4"/><stop offset=".82" stop-color="#90a9c2"/><stop offset="1" stop-color="#687e9a"/></linearGradient>
 <linearGradient id="blue"><stop stop-color="#1b5bba"/><stop offset=".32" stop-color="#4496f9"/><stop offset=".74" stop-color="#1564cf"/><stop offset="1" stop-color="#0d3d8c"/></linearGradient>
 <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fcfeff"/><stop offset="1" stop-color="#b8ccdf"/></linearGradient>
@@ -286,19 +352,7 @@ td.appear.post .numbers{animation:reveal .55s .52s both}
 <g fill="#20354b" stroke="#14273b" stroke-width="2"><circle cx="-55" cy="-8" r="11"/><circle cx="-28" cy="-8" r="11"/><circle cx="51" cy="-8" r="11"/></g>
 <g fill="#bdd2df"><circle cx="-55" cy="-8" r="5"/><circle cx="-28" cy="-8" r="5"/><circle cx="51" cy="-8" r="5"/></g>
 <path d="M-44-45 -27-54 -10-45 -27-36Z" fill="#3185ef"/><path d="M-44-40 -27-31 -10-40" fill="none" stroke="#1257c2" stroke-width="3"/>
-</g></defs>
-<!-- A single internal handoff or a road shipment -->
-<g id="internal">
-<path d="M308 229H927" stroke="#dce8f6" stroke-width="27" stroke-linecap="round"/>
-<path id="dash" d="M316 229H907" stroke="#6590c5" stroke-dasharray="13 11" stroke-width="3"/>
-<path d="m900 220 12 9-12 9" stroke="#446d9e" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-</g>
-<g id="road">
-<path d="M280 239H966" stroke="#c4d2dd" stroke-width="44"/><path d="M280 237H966" stroke="#70829a" stroke-width="35"/>
-<path d="M280 238H966" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/><path d="M904 229 916 238 904 247" stroke="white" stroke-width="4" fill="none"/>
-<g id="truck"><use href="#lorry"/><g id="onboard"><rect x="-63" y="-62" width="72" height="32" rx="8" fill="#142d4b"/><text x="-27" y="-39" font-size="20" font-weight="700" fill="white" text-anchor="middle">1 kg</text></g></g>
-</g>
-<g transform="translate(130 236)">
+</g><g id="labA">
 <use href="#base" color="#ffbd30"/>
 <!-- Weighing booth -->
 <path d="M-179 0V-87L0-169 162-95V-8L0-82Z" fill="url(#wall)" stroke="#8fa8c1" stroke-width="1.4"/>
@@ -326,7 +380,7 @@ td.appear.post .numbers{animation:reveal .55s .52s both}
 <use href="#drum" transform="translate(-111 14) scale(1.05)"/>
 <use href="#worker" transform="translate(-39 46) scale(1.07)"/>
 </g>
-<g transform="translate(1110 236)">
+<g id="labB">
 <use href="#base" color="#53bafa"/>
 <path d="M-162-8V-93L0-167 166-91V-6L0-82Z" fill="url(#wall)" stroke="#8ca7c1" stroke-width="1.4"/>
 <path d="M0-166 166-91V-6L0-82Z" fill="#aac0d7"/>
@@ -345,6 +399,106 @@ td.appear.post .numbers{animation:reveal .55s .52s both}
 <circle cx="55" cy="37" r="3" fill="#008a65"/><circle cx="65" cy="32" r="3" fill="#e99721"/>
 <use href="#worker" transform="translate(117 25) scale(-1 1)"/>
 </g>
+<g id="weigh4">
+<use href="#base" color="#ffbd30"/>
+<!-- Weighing booth -->
+<path d="M-179 0V-87L0-169 162-95V-8L0-82Z" fill="url(#wall)" stroke="#8fa8c1" stroke-width="1.4"/>
+<path d="M0-165 162-91V-8L0-82Z" fill="#adbed0"/>
+<path d="M-179-86 0-168 162-94" stroke="#fefefe" stroke-width="6" fill="none"/>
+<path d="M-179-77 0-159 162-85" stroke="#e2a020" stroke-width="7" fill="none"/>
+<path d="M-172-64 -130-83V-36L-172-17Z" fill="url(#glass)" stroke="#eff9ff" stroke-width="4"/>
+<path d="M-146-75 -169-32M-136-78 -152-46" stroke="#c9f3ff" opacity=".35" stroke-width="5"/>
+<path d="M-117-83 -79-100V-61L-117-44Z" fill="#fff" stroke="#788fa9" stroke-width="2"/>
+<path d="M-109-76 -85-87M-109-69 -94-76" stroke="#2f71bb" stroke-width="3"/>
+<path d="M-69-119 2-151 87-112V-22L19 9-69-30Z" fill="#9ab2c8" stroke="#597794" stroke-width="2"/>
+<path d="M-64-109 13-75V-5L-64-39Z" fill="#f2fbff"/>
+<path d="M13-75 81-106V-40L13-5Z" fill="#c4dceb"/>
+<path d="M-69-119 2-151 87-112 16-80Z" fill="#f5fbff" stroke="#849cb2" stroke-width="1.6"/>
+<path d="M-68-118 16-80 87-112V-95L16-63-68-101Z" fill="#708ca6"/>
+<path d="M-68-118 16-80V-63L-68-101Z" fill="#c7dae7"/>
+<path d="M-56-105 5-77" stroke="#7491ac" stroke-width="6" stroke-dasharray="2 2"/>
+<path d="M24-75 59-91" stroke="#c2dbed" stroke-width="5" stroke-dasharray="2 2"/><circle cx="74" cy="-96" r="3" fill="#72ffde"/>
+<path d="M-68-40 16-2 86-34V-11L16 21-68-17Z" fill="#809cb5"/>
+<path d="M-68-40 16-2V21L-68-17Z" fill="url(#wall)"/>
+<path d="M-68-40 4-72 87-34 16-2Z" fill="#e5f2fb" stroke="#7798b3" stroke-width="2"/>
+<path d="M-31-45 0-59 31-45 0-31Z" fill="#748ca5"/><path d="M-31-49 0-63 31-49 0-35Z" fill="#fff" stroke="#84a4c0" stroke-width="1.4"/>
+<path d="M-20-32 -2-24V-13L-20-21Z" fill="#17344d"/><path d="M-17-26 -5-21" stroke="#5bf2df" stroke-width="3"/>
+<path d="M105-77 145-59V-30L105-48Z" fill="#2c4864" stroke="white" stroke-width="3"/><path d="M112-66 136-55M112-59 127-52" stroke="#5fe4ee" stroke-width="3"/>
+
+<use href="#worker" transform="translate(-43 25) scale(1.08)"/>
+</g>
+<linearGradient id="woven"><stop stop-color="#57bda8"/><stop offset=".18" stop-color="#bff6df"/><stop offset=".5" stop-color="#edfff6"/><stop offset=".83" stop-color="#9adecb"/><stop offset="1" stop-color="#48af91"/></linearGradient>
+<linearGradient id="poly"><stop stop-color="#9ebad3"/><stop offset=".15" stop-color="#ecf7ff"/><stop offset=".42" stop-color="#fff"/><stop offset=".76" stop-color="#ddebfa"/><stop offset=".94" stop-color="#aec8dd"/><stop offset="1" stop-color="#e4eff7"/></linearGradient>
+<g id="sack" stroke-linejoin="round">
+<ellipse rx="32" ry="9" fill="#243754" opacity=".19"/>
+<path d="M-25-67Q-13-63 25-68L22-55C35-36 29-19 27-9L30-1Q1 8-29 0L-25-9C-34-27-30-42-21-55Z" fill="url(#woven)" stroke="#247664" stroke-width="1.6"/>
+<path d="M-24-64Q0-60 24-65" fill="none" stroke="#068766" stroke-width="4"/>
+<path d="M-22-58Q-2-53 20-58M-24-51-13-42M21-53 13-39M-26-8-16-16M25-16 17-11" fill="none" stroke="#5baf9c" stroke-width="2"/>
+<path d="M-28-30Q0-24 29-31V-15Q0-9-27-15Z" fill="#078567"/>
+<rect x="-13" y="-44" width="26" height="25" rx="2" fill="white" stroke="#8ac4af"/>
+<path d="M-9-39H9M-9-35H5M-9-31H8" stroke="#264959" stroke-width="1.8"/>
+<path d="M-8-25H8" stroke="#264959" stroke-width="5" stroke-dasharray="1 1.4"/>
+</g>
+<g id="carton" stroke-linejoin="round">
+<ellipse cy="1" rx="37" ry="10" fill="#243754" opacity=".2"/>
+<path d="M-33-46 0-60 34-46 34-7 0 7-33-7Z" fill="#e69a4d" stroke="#944b1b" stroke-width="1.5"/>
+<path d="M-33-46 0-60 34-46 0-31Z" fill="#ffda98"/><path d="M0-31 34-46V-7L0 7Z" fill="#b66326"/>
+<path d="M-21-51 12-36 22-41-10-55Z" fill="#fff1d2"/><path d="M12-36 22-41V-27L12-23Z" fill="#edc598"/>
+<path d="M-28-33 -6-24V-6L-28-15Z" fill="#fff8ed"/><path d="M-24-27 -10-21M-24-23-15-19" stroke="#783f23" stroke-width="2"/>
+<path d="M8-7 27-15M12-13V-20m-3 5 3-5 3 2M23-17V-24m-3 5 3-5 3 2" stroke="#fbe8c5" fill="none" stroke-width="2"/>
+</g>
+<g id="sealed" stroke-linejoin="round">
+<ellipse cy="2" rx="32" ry="9" fill="#40322c" opacity=".24"/>
+<path d="M-7-65 -20-86 -10-83 -6-92 3-87 11-93 13-83 22-86 7-65Z" fill="url(#poly)" stroke="#6e88a1" stroke-width="1.5"/>
+<path d="M-6-64C-10-56-20-54-25-43Q-33-27-28-12L-33-3Q-28 3-18 2Q0 10 18 2L33 1 29-9C35-42 17-52 6-64Z" fill="url(#poly)" stroke="#6884a1" stroke-width="1.6"/>
+<path d="M-26-34Q-15-44 1-38Q14-33 25-41Q32-23 27-6Q-3 5-27-6Z" fill="#fffbeb" opacity=".8"/>
+<path d="M-10-82-2-65 0-84M1-65 11-80M-4-60-17-44M5-59 13-47M-30-3-18-11M28-3 20-13M-24-37-22-19M23-36 26-19" stroke="#a3b8c9" stroke-width="2" fill="none"/>
+<path d="M-10-66 10-66 24-72M-9-63H9" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="5" y="-70" width="8" height="11" rx="1.5" fill="currentColor" stroke="#183452" stroke-width="1"/>
+<rect x="-19" y="-38" width="38" height="29" rx="4" fill="#fff" stroke="currentColor" stroke-width="1.5"/>
+<path d="M-18-33H18" stroke="currentColor" stroke-width="8"/>
+</g>
+<g id="pallet3">
+<ellipse rx="133" ry="33" cy="14" fill="#344660" opacity=".14" filter="url(#shadow)"/>
+<path d="M-128-7-79-39H129V-16L81 27H-128Z" fill="#88542e"/>
+<path d="M-128 22H81M-128 0H82" stroke="#e0a155" stroke-width="7"/>
+<path d="M-115 3V19M-24 3V19M69 3V19" stroke="#cf8841" stroke-width="21"/>
+<path d="M-128-6-79-39H129L81-6Z" fill="#f3c780"/>
+<path d="M-95-6-46-39M-62-6-13-39M-29-6 20-39M4-6 53-39M37-6 86-39M70-6 119-39" stroke="#b17435" stroke-width="4"/>
+<path d="M-128-6H81L129-39" stroke="#f5b657" stroke-width="5" fill="none"/>
+<g text-anchor="middle" fill="#102b48" font-weight="700" font-size="12">
+<g transform="translate(-79 -15) scale(.93)" color="#1a60d4"><use href="#sealed"/><text y="-15">1 kg</text></g>
+<g transform="translate(-5 -14) scale(1.04)" color="#087e64"><use href="#sealed"/><text y="-15">2 kg</text></g>
+<g transform="translate(71 -17) scale(1.13)" color="#cb621b"><use href="#sealed"/><text y="-15">3 kg</text></g>
+</g></g>
+</defs></svg>
+<header><div class="bar">
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#122d53" d="M2 25 20 15 38 25 38 29 20 39 2 29Z"/><path fill="#23bbde" d="M2 18 20 8 38 18 38 21 20 31 2 21Z"/><path fill="#165ddd" d="M2 10 20 0 38 10 38 13 20 23 2 13Z"/><path fill="#fff" d="m12 10 8-4.5 8 4.5-8 4.5Z"/></svg>Stock flow</div>
+<nav aria-label="Scenario"><button><span>01</span>Single site</button><button><span>02</span>Two sites</button><button><span>03</span>Delayed takeout</button><button><span>04</span>Intermediate material</button></nav>
+<div class="tools"><button id="tech" title="Technical details and workshop questions (T)"><i data-i="layers"></i>Technical details</button><button id="full" title="Full screen (F)" aria-label="Full screen"><i data-i="expand"></i></button></div>
+</div></header>
+<main>
+<div class="lead">
+<div id="story" aria-live="polite"><h1 id="headline"></h1><p id="caption"></p></div>
+<button id="rawBtn" class="light" hidden><i data-i="box"></i>Material details</button><div id="options" hidden><strong>When should SAP record consumption?</strong><div class="switch"><button>After receipt</button><button>At bulk use</button></div></div>
+</div>
+<div id="standardPanel" class="panel">
+<div class="scene"><svg id="world" viewBox="-180 0 1600 365" role="img" aria-labelledby="desc">
+<title id="desc">The journey of 1 kg</title>
+
+<!-- A single internal handoff or a road shipment -->
+<g id="internal">
+<path d="M308 229H927" stroke="#dce8f6" stroke-width="27" stroke-linecap="round"/>
+<path id="dash" d="M316 229H907" stroke="#6590c5" stroke-dasharray="13 11" stroke-width="3"/>
+<path d="m900 220 12 9-12 9" stroke="#446d9e" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="road">
+<path d="M280 239H966" stroke="#c4d2dd" stroke-width="44"/><path d="M280 237H966" stroke="#70829a" stroke-width="35"/>
+<path d="M280 238H966" stroke="#fff" stroke-width="3" stroke-dasharray="16 14"/><path d="M904 229 916 238 904 247" stroke="white" stroke-width="4" fill="none"/>
+<g id="truck"><use href="#lorry"/><g id="onboard"><rect x="-63" y="-62" width="72" height="32" rx="8" fill="#142d4b"/><text x="-27" y="-39" font-size="20" font-weight="700" fill="white" text-anchor="middle">1 kg</text></g></g>
+</g>
+<use href="#labA" transform="translate(130 236)"/>
+<use href="#labB" transform="translate(1110 236)"/>
 <g font-weight="700" font-size="29" fill="#132741" text-anchor="middle">
 <text id="leftLabel" x="130" y="31"></text><text id="rightLabel" x="1110" y="31"></text>
 <g fill="#506582" font-weight="400" font-size="21"><text id="leftSub" x="130" y="54"></text><text id="rightSub" x="1110" y="54"></text></g>
@@ -370,9 +524,83 @@ td.appear.post .numbers{animation:reveal .55s .52s both}
 </g></svg>
 </div>
 <div class="ledger"><table aria-label="Stock remaining by step, including material in transit" id="matrix"></table></div></div>
+<div class="panel" id="fourth" hidden>
+  <div id="bomStage" class="fourIntro" hidden></div>
+  <div id="bagStage" class="fourIntro" hidden>
+    <div class="packVisual">
+      <svg viewBox="0 0 640 374" role="img" aria-label="Three bags with separate seals on one pallet, weighing 1, 2 and 3 kg">
+        <rect x="38" y="12" width="564" height="339" rx="32" fill="#fffbeb" stroke="#d7a232" stroke-width="2.5" stroke-dasharray="9 7"/>
+        <g text-anchor="middle" font-size="21" font-weight="700">
+        <text x="158" y="55" fill="#1457c7">RM-001</text><text x="307" y="55" fill="#007257">RM-002</text><text x="461" y="55" fill="#ad4e12">RM-003</text>
+        </g><path d="M158 66v33M307 66v16M461 66v6" stroke="#9e8e70" stroke-width="2" stroke-dasharray="4 4"/>
+        <use href="#pallet3" transform="translate(320 293) scale(1.84)"/>
+      </svg>
+    </div>
+    <div class="identity"><div class="kicker">Intermediate material</div>
+      <h2>INT-001 <span>6 kg</span></h2>
+      <p>The weighing order produces one stock item. Each raw material stays in its own sealed bag.</p>
+      <dl><dt>Site A storage unit</dt><dd>SU 2000012350</dd><dt>Batch</dt><dd>INT0000001</dd><dt>Expiry date</dt><dd>Derived from the raw material batches</dd></dl>
+      <div class="eq">1 kg + 2 kg + 3 kg = 6 kg</div>
+    </div>
+  </div>
+  <div id="intScene" class="scene" hidden>
+    <svg viewBox="0 0 1600 370" role="img" aria-labelledby="desc4">
+      <title id="desc4">Weighing order at Site A and bulk order at Site B</title>
+      <g text-anchor="middle" fill="#152c4b" font-weight="700">
+        <g id="orderA"><rect x="13" y="6" width="540" height="65" rx="14" fill="#ffedbd" stroke="#edb642" stroke-width="2"/>
+          <text x="283" y="34" font-size="26">Site A · Weighing order 10001234</text><text x="283" y="59" font-size="21" fill="#76450a">Output · INT-001</text>
+        </g>
+        <g id="orderB"><rect x="1092" y="6" width="494" height="65" rx="14" fill="#e2efff" stroke="#76adee" stroke-width="2"/>
+          <text x="1339" y="34" font-size="26">Site B · Bulk order 10001235</text><text x="1339" y="59" font-size="21" fill="#155495">INT-001 goes into HEADER-001</text>
+        </g>
+        <path d="M480 249H1260" stroke="#c3cfda" stroke-width="45"/><path d="M480 247H1260" stroke="#74859e" stroke-width="35"/>
+        <path d="M480 247H1250" stroke="white" stroke-width="3" stroke-dasharray="18 15"/>
+        <path d="M1100 238l12 9-12 9" stroke="white" stroke-width="4" fill="none"/>
+        <use href="#weigh4" transform="translate(326 246) scale(1.01)"/>
+        <use href="#labB" transform="translate(1360 246) scale(1.01)"/>
+        <g id="inputRack">
+          <rect x="12" y="79" width="201" height="280" rx="14" fill="white" stroke="#d5dfea" stroke-width="2"/>
+          <g stroke="#d5dfea" stroke-width="1.6"><path d="M23 171H201M23 265H201"/></g>
+          <use href="#drum" transform="translate(53 156) scale(1.06)"/>
+          <use href="#sack" transform="translate(53 250) scale(1.04)"/>
+          <use href="#carton" transform="translate(53 343)"/>
+          <g font-size="21"><text x="148" y="118" fill="#1253b7">RM-001</text><text x="148" y="212" fill="#037a60">RM-002</text><text x="148" y="305" fill="#ad4e12">RM-003</text></g>
+          <g font-size="24"><text x="148" id="qtyA" y="148">200 kg</text><text x="148" id="qtyB" y="242">200 kg</text><text x="148" id="qtyC" y="335">200 kg</text></g>
+        </g>
+        <g id="intTruck"><use href="#lorry" transform="scale(1.3)"/><g id="intLoad"><rect x="-94" y="-87" width="114" height="53" rx="6" fill="#17365c"/><text x="-37" y="-64" fill="white" font-size="20">INT-001</text><text x="-37" y="-42" fill="#ffe5a0" font-size="20">6 kg</text></g></g>
+        <g id="intCargo"><use href="#pallet3" transform="scale(.82)"/></g>
+        <g id="cargoNote"><path d="M0-3V-21" stroke="#78520b" stroke-width="2"/>
+          <rect x="-123" y="-85" width="246" height="64" rx="12" fill="#ffdd89" stroke="#d5a038" stroke-width="2"/>
+          <text id="packLabel" y="-59" font-size="23" fill="#513401"></text><text id="packNote" y="-35" font-size="19" fill="#624208"></text>
+        </g>
+        <text id="fourEvent" x="824" y="56" font-size="31"></text>
+        <text id="fourNote" x="824" y="94" font-size="23" font-weight="400" fill="#415572"></text>
+        <text id="fourNote2" x="824" y="127" font-size="22" fill="#194984"></text>
+        <g id="fourStatus" transform="translate(824 318)">
+          <rect x="-250" y="-26" height="52" width="500" rx="13" fill="#e6efff"/>
+          <text id="fourMessage" y="8" font-size="23"></text>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="ledger" id="intLedger" hidden><table class="six" id="intTable" aria-label="Stock from the three original packs, including intermediate stock"></table></div>
+  <div id="reviewStage" hidden>
+    <table aria-label="Delayed takeout and intermediate material comparison">
+    <thead><tr><th>Design choice</th><th>03 · Delayed takeout</th><th>04 · Intermediate material</th></tr></thead>
+    <tbody>
+    <tr><th>Process orders</th><td>One bulk order</td><td>Weighing order and bulk order</td></tr>
+    <tr><th>Bill of materials</th><td>Raw materials in the bulk BOM</td><td>Bulk BOM includes INT-001, with its own BOM</td></tr>
+    <tr><th>At weighing</th><td>Defer consumption in SAP</td><td>Consume raw materials against the weighing order</td></tr>
+    <tr><th>Weighed material</th><td>MES order handling unit (OHU)</td><td>Separate sealed bags, no raw material OHU</td></tr>
+    <tr><th>Stock creation</th><td>No new intermediate material</td><td>New INT stock, SU, batch and derived expiry</td></tr>
+    <tr><th>Shipment</th><td>Weighed raw materials</td><td>INT-001 as one stock item</td></tr>
+    <tr><th>At bulk use</th><td>Consume weighed raw materials</td><td>Consume INT-001 against the bulk order</td></tr>
+    </tbody></table>
+  </div>
+</div>
 <div class="controls">
 <div class="pair"><button class="light" id="restart" title="Restart scenario (R)" aria-label="Restart scenario"><i data-i="reset"></i></button><button class="light" id="back" title="Previous step (Left arrow)"><i data-i="back"></i>Back</button></div>
-<div class="footnote" id="footnote"></div>
+<div class="footnote" id="footnote"></div><div class="chapters" id="chapters" hidden><button data-p="0">BOM</button><button data-p="2">Pallet</button><button data-p="3">Process</button><button data-p="9">Compare</button></div>
 <button class="primary" id="next" title="Next step (Right arrow)"><span></span><i data-i="forward"></i></button>
 </div></main>
 <dialog id="drawer" aria-labelledby="dtitle"><div class="row"><h2 id="dtitle">Technical details</h2><button class="light" id="close" aria-label="Close"><i data-i="close"></i></button></div><div class="sheet" id="notes"></div></dialog>
@@ -492,6 +720,14 @@ function table(forward,change){
  }
 }
 function render(forward=false,change=false){
+ const fourth=scenario===3;
+ $('standardPanel').hidden=fourth;
+ $('fourth').hidden=!fourth;
+ $('chapters').hidden=!fourth;
+ $('footnote').hidden=fourth;
+ $('rawBtn').hidden=!(fourth&&step>=3&&step<=8);
+ if(fourth){renderFourth(forward);return}
+
  const [name,title,cap,mid,note,seal,cta]=scenarios()[scenario][step];
  const single=scenario===0,early=scenario===1,delayed=scenario===2;
  const {used,posted,blocked,stock,sap}=snapshot(step);
@@ -531,6 +767,7 @@ function render(forward=false,change=false){
 }
 function jump(s,k=0){const forward=s===scenario&&k===step+1;scenario=s;step=k;render(forward)}
 function advance(){
+ if(scenario===3){if(step<9)jump(3,step+1);else jump(3,0);return}
  if(step<scenarios()[scenario].length-1)jump(scenario,step+1);
  else if(scenario<2)jump(scenario+1);else openDetails(true);
 }
@@ -539,6 +776,7 @@ const request='<section><b>Question for the MES team</b><p>Can the MES confirm w
 const questions='<h3>Questions for the workshop</h3><ol><li>Can the MES move the trigger by configuration? Which event can release it, and how do we prevent duplicate postings?</li><li>What should the MES send at weighing instead? Could a WM move place the weighed stock in a staging area with one SU per order?</li><li>Can Site B keep OHU 7800054321 or must it create a new OHU? If a new OHU is needed, how will the MES link it to the original OHU, batch and order without counting the kilo twice?</li><li>How can SAP protect the weighed quantity for its order without blocking the transfer?</li><li>How will both systems represent the weighed portion and the remainder in the original SU?</li><li>Can Site B reuse the existing 261 and WM transfer order logic with the receiving stock and location?</li></ol>';
 const context='<details><summary>Plant and warehouse design</summary><p>In this example, a single SAP plant has two storage locations. Operators weigh the material at Site A and use it in production at Site B. A stock transport order (STO) moves the weighed material between the two locations.</p><p>The manufacturing execution system (MES) tracks the material for the order. The unit numbers and quantities are illustrative.</p></details><details><summary>Standard MES and SAP sequence</summary><ol><li>In the weighing booth, the MES moves 1 kg from storage unit (SU) 2000012345 into order handling unit (OHU) 7800054321 for the process order. The material remains MES stock.</li><li>Confirming weighing and dispensing (W&amp;D) triggers the takeout message. SAP posts goods issue 261 to the process order.</li><li>A warehouse transfer order (TO) reconciles the goods issue with the stock in the weighing booth.</li><li>The MES consumes the OHU quantity when it is used in bulk manufacturing.</li></ol></details><details><summary>How to read the quantities</summary><p>Each total covers the original 200 kg, including any stock in transit and excluding consumption. Read down a column to compare systems or across a row to follow the stock. The 199 kg left in the original drum stay at the weighing site. The pallet physically moves to production on the single site. No separate MES movement event is assumed.</p><p>SU 2000012345 and OHU 7800054321 are example identifiers. In the delayed scenario, SU 2000012346 identifies the weighed 1 kg at Site A. It has no SAP SU in transit. Site B creates SU 2000012347 on receipt. If takeout follows receipt, −1 kg shows the issue from that new SU. The 199 kg in SU 2000012345 stay at Site A.</p><p><b>Open MES question</b> — Can Site B use the original OHU or must it create another one? The MES totals show the intended stock balance for either option. The SAP SU change does not determine the MES identifier.</p><p>“Transfer blocked” describes the lack of stock for the physical transfer posting. It does not imply a specific SAP error at STO document creation. The truck illustrates the planned route.</p></details>';
 function openDetails(review=false){
+ if(scenario===3){fourthDetails(false);return}
  const focus=[
  ['The same 200 kg drum is identified as SU 2000012345 in the MES and SAP.','The 261 and WM transfer order follow W&D confirmation. The pallet can move to bulk manufacturing on site. There is no intersite STO.','The MES consumes the OHU quantity. SAP has already posted the 261.'],
  ['The two sites require a stock transfer between storage locations.','The 261 has removed this 1 kg from SAP stock. The MES still holds the OHU in the booth.','The same 1 kg cannot be issued for the STO because the order has already consumed it in SAP.'],
@@ -547,10 +785,133 @@ function openDetails(review=false){
  put('dtitle',review?'Workshop discussion':'Technical details');
  $('notes').innerHTML=(review?request+'<h3>What stays in place</h3><p>One SAP plant, two storage locations, weighing at Site A and the stock transfer to Site B. The requested change concerns the timing of SAP consumption. Implementation effort remains open.</p>':'<section><b>'+scenarios()[scenario][step][0]+' · '+['Single site','Two sites','Delayed takeout'][scenario]+'</b><p>'+focus+'</p></section>')+
  '<h3>Two timing options to validate</h3><p><b>After receipt</b> keeps SAP stock through the transfer. SAP and MES differ until bulk use.</p><p><b>At bulk use</b> keeps the 1 kg in both systems until production uses it.</p>'+(review?questions+context:context+'<br>'+request+questions)+
- '<div class="keys">← / → &nbsp; Steps &nbsp; · &nbsp; 1 / 2 / 3 &nbsp; Scenarios &nbsp; · &nbsp; R &nbsp; Restart<br>F &nbsp; Full screen &nbsp; · &nbsp; T &nbsp; Details &nbsp; · &nbsp; Esc &nbsp; Close</div><button id="return" class="primary">'+(review?'Restart presentation':'Back to simulation')+'</button>';
+ '<div class="keys">← / → &nbsp; Steps &nbsp; · &nbsp; 1 / 2 / 3 / 4 &nbsp; Scenarios &nbsp; · &nbsp; R &nbsp; Restart<br>F &nbsp; Full screen &nbsp; · &nbsp; T &nbsp; Details &nbsp; · &nbsp; Esc &nbsp; Close</div><button id="return" class="primary">'+(review?'Restart presentation':'Back to simulation')+'</button>';
  $('return').onclick=()=>{$('drawer').close();if(review){receipt=false;jump(0)}};
  $('drawer').showModal();$('drawer').scrollTop=0;
 }
+// Scenario 4 uses a separate weighing order and tracks a group of three materials.
+const inputs=[
+  {id:'RM-001',pack:'Drum',symbol:'drum',su:'2000012345',kg:1,color:'#155fc8'},
+  {id:'RM-002',pack:'Sack',symbol:'sack',su:'2000012346',kg:2,color:'#06765b'},
+  {id:'RM-003',pack:'Box',symbol:'carton',su:'2000012347',kg:3,color:'#ad4e12'}
+];
+const fourthStory=[
+ ['How the bulk order works today','The bill of materials (BOM) lists three raw materials directly under the bulk product. One process order consumes all three.','Introduce INT-001'],
+ ['Give weighing its own process order','The weighing order produces INT-001. The bulk order now consumes that intermediate instead of the three raw materials.','See the pallet'],
+ ['One material number, three sealed bags','INT-001 groups the weighed portions for stock tracking. The operator seals each bag separately and keeps the materials unmixed.','Start simulation'],
+ ['Start with three different raw materials','Site A holds 200 kg of each material. The weighing order calls for 1 kg from the drum, 2 kg from the sack and 3 kg from the box.','Confirm weighing'],
+ ['Takeout consumes the raw materials','The MES consumes the portions directly, without an OHU. SAP charges 6 kg to the weighing order. The sealed bags stay on the pallet.','Create INT stock'],
+ ['The same bags become transferable stock','The MES creates a new SU and sends Stock Creation on Process Order to SAP. Both systems now hold 6 kg of INT-001.','Ship INT-001'],
+ ['Ship the intermediate to Site B','The same three sealed bags travel together. SAP tracks 6 kg of INT-001 in transit without an SU. The batch and expiry stay the same.','Receive INT-001'],
+ ['Receive the same batch at Site B','SAP creates a new SU for the 6 kg received. The batch keeps its original expiry date. The bulk order can now consume INT-001.','Use in bulk'],
+ ['The bulk order consumes INT-001','The MES records bulk use and triggers a second takeout for the intermediate. Only INT-001 is charged to the bulk order. The raw materials were consumed once at Site A.','Compare options'],
+ ['Two ways to keep stock available for shipment','Option 3 delays the raw material takeout. Option 4 keeps it at weighing and creates a different stock item for transfer.','Restart option 4']
+];
+const scenes4=[
+ ['Three source packs','Weigh 1 kg + 2 kg + 3 kg','Target output · 6 kg of INT-001','600 kg of raw materials'],
+ ['Raw material takeout','Weighing order · 6 kg consumed','No raw material OHU','Stock creation pending'],
+ ['Stock creation','INT-001 · 6 kg','Batch INT0000001','Expiry derived from input batches'],
+ ['In transit','INT-001 · 6 kg','Batch INT0000001','SAP stock in transit · No SU'],
+ ['Receipt at Site B','INT-001 · 6 kg','Batch INT0000001','Same batch and expiry date'],
+ ['Intermediate takeout','Bulk order · 6 kg consumed','INT-001 · Batch INT0000001','594 kg of raw materials remain']
+];
+function tree(proposed,animate){
+ const y=proposed?300:197;
+ const nodes=inputs.map((r,j)=>'<g transform="translate('+(106+204*j)+' '+y+')"><rect x="-94" y="0" width="188" height="123" rx="14" fill="white" stroke="#bfd1e0" stroke-width="1.8"/><use href="#'+r.symbol+'" transform="translate(-51 75) scale(.93)"/><text x="32" y="42" font-size="21" fill="'+r.color+'">'+r.id+'</text><text x="32" y="71" font-size="23">'+r.kg+' kg</text><text x="0" y="108" font-weight="400" fill="#435a76" font-size="19">'+r.pack+'</text></g>').join('');
+ const svg='<svg viewBox="0 0 620 440" role="img" aria-label="'+(proposed?'Bulk product includes INT-001, whose BOM contains three raw materials':'Bulk product contains three raw materials directly')+'"><g font-weight="700" fill="#173454" text-anchor="middle">'+
+ '<rect x="3" y="3" width="614" height="'+(proposed?131:350)+'" rx="20" fill="#e7f2ff" stroke="#abcfee" stroke-width="1.6"/>'+
+ '<text x="310" y="34" fill="#1e5598" font-size="20">'+(proposed?'Site B · Bulk order':'Bulk order')+'</text>'+
+ '<rect x="173" y="49" width="274" height="70" rx="13" fill="#1965b8"/><text x="310" y="78" fill="white" font-size="23">HEADER-001</text><text x="310" y="103" font-weight="400" font-size="19" fill="white">Bulk product</text>'+
+ (proposed?'<g class="mid"><rect x="3" y="144" width="614" height="293" rx="20" fill="#fff3cd" stroke="#edc562" stroke-width="1.6"/><path d="M310 119V170" stroke="#4e7099" stroke-width="3"/><path d="m303 158 7 9 7-9" fill="none" stroke="#4e7099" stroke-width="3"/><rect x="156" y="171" width="308" height="77" rx="13" fill="#ffda75" stroke="#d99c27" stroke-width="1.5"/><text x="310" y="201" font-size="23" fill="#604008">INT-001 · 6 kg</text><text x="310" y="229" font-size="18" fill="#604008">Weighed raw materials</text><text x="78" y="197" font-size="19" fill="#81500d">Site A</text><text x="78" y="222" font-size="17" fill="#81500d">Weighing</text><text x="78" y="242" font-size="17" fill="#81500d">order</text></g>':'<text x="310" y="400" font-size="22" fill="#334e6b">All three inputs go directly to the bulk order.</text>')+
+ '<g class="connect" stroke="#56779c" stroke-width="3" fill="none"><path d="M310 '+(proposed?248:119)+'V'+y+' M106 '+y+'v-28h408v28"/></g><g class="branches">'+nodes+'</g></g></svg>';
+ return '<section class="treeCard '+(animate&&proposed?'entering':'')+'"><h2>'+(proposed?'Proposed BOM <small>2 BOMs · 2 orders</small>':'Current BOM <small>1 BOM · 1 order</small>')+'</h2>'+svg+'</section>';
+}
+const processLabels=['Start','Takeout','Stock creation','Shipment','Receipt','Bulk use'];
+function unitCell(j,row,animate){
+ const physical=row===0, sap=row===2, weighed=j>0, pending=j===1, final=j===5;
+ const total=final||(!physical&&pending)?594:600;
+ const color=physical?'':pending?'warn':j===2?'fresh':final?'even':'';
+ const status=physical?['Site A','Sealed','Sealed','Split','Split','Used'][j]:['Raw stock','Takeout','Created',sap?'No SU':'In stock','Received','Takeout'][j];
+ let item='',val='6 kg',tone='stockINT';
+ if(physical && weighed)item=final?'Used in bulk':j===3?'Bags on truck':j===4?'Bags at Site B':'Bags at Site A';
+ if(!physical && weighed)item=pending?'RM consumed':final?'INT consumed':'INT-001';
+ if(final||(!physical&&pending))tone='outflow';
+ return '<td class="'+(j===step-3?'active ':'')+color+(animate?' appear':'')+'"><div class="numbers"><div class="summary"><strong>'+total+' kg</strong><small>'+status+'</small></div><div class="line"><button class="inspect" title="Show each raw material and its remaining stock" data-stock="'+j+'">Raw materials</button><b>'+(weighed?594:600)+' kg</b></div>'+
+ (weighed?'<div class="line '+tone+'"><span>'+item+'</span><b>'+val+'</b></div>':'')+'</div></td>';
+}
+function renderUnits(i,forward){
+ const target=$('intTable');
+ let history='<thead><tr><th scope="col">Total stock</th>'+processLabels.map((s,j)=>'<th scope="col" class="'+(j===i?'active':j<i?'done':'')+'"><button data-event="'+j+'" '+(i===j?'aria-current="step"':'')+'><span>'+(j<i?icon('check'):j+1)+'</span>'+s+'</button></th>').join('')+'</tr></thead><tbody>';
+ systems.forEach(([symbol,sys],row)=>{
+  history+='<tr><th scope="row"><div class="system"><i>'+icon(symbol)+'</i>'+sys+'</div></th>'+processLabels.map((s,j)=>j<=i?unitCell(j,row,forward&&i===j):'<td class="blank" aria-label="Pending">–</td>').join('')+'</tr>';
+ });
+ const refocus=document.activeElement.closest('th button');
+ target.innerHTML=history+'</tbody>';
+ const heads=all('#intTable th button');
+ heads.forEach((b,j)=>b.onclick=()=>jump(3,j+3));
+ if(refocus&&heads[i])heads[i].focus({preventScroll:true});
+ all('[data-stock]').forEach(b=>b.onclick=()=>fourthDetails(true,Number(b.dataset.stock)));
+ const scroll=$('intLedger');
+ if(scroll.scrollWidth>scroll.clientWidth)scroll.scrollLeft=i?heads[i].parentElement.offsetLeft-target.querySelector('th').offsetWidth-4:0;
+}
+function renderFourth(forward){
+ const i=step-3, flow=i>=0&&i<6, [title,caption,btn]=fourthStory[step];
+ pressed('nav button',3);pressed('.chapters button',step<2?0:step===2?1:flow?2:3);
+ $('options').hidden=true;$('back').disabled=false;
+ put('headline',title);put('caption',caption);document.querySelector('#next span').textContent=btn;
+ $('story').className=step===5||step===8?'ok':'';
+ $('bomStage').hidden=step>1;$('bagStage').hidden=step!==2;
+ $('intScene').hidden=!flow;$('intLedger').hidden=!flow;$('reviewStage').hidden=step!==9;
+ if(step<2){
+   $('bomStage').classList.toggle('solo',step===0);
+   $('bomStage').innerHTML=tree(false,false)+(step===1?tree(true,forward):'');
+ }
+ if(!flow)return;
+ const [event,detail,second,message]=scenes4[i];
+ put('desc4',title+'. '+caption);put('fourEvent',event);put('fourNote',detail);put('fourNote2',second);put('fourMessage',message);
+ $('fourStatus').querySelector('rect').setAttribute('fill',i===1?'#fff0c8':i>1?'#dbf6ed':'#e6efff');
+ $('fourMessage').setAttribute('fill',i===1?'#824800':i>1?'#006950':'#194984');
+ ['qtyA','qtyB','qtyC'].forEach((id,j)=>put(id,(i===0?200:200-inputs[j].kg)+' kg'));
+ $('orderA').style.opacity=i<4?1:.62;$('orderB').style.opacity=i>=3?1:.62;
+ const packed=i===1||i===2||i===4;
+ move('intCargo',i>=4?1213:444,i>=4?293:290);
+ move('cargoNote',i>=4?1194:447,183);
+ put('packLabel',i===1?'3 sealed bags':'INT-001 · 6 kg');
+ put('packNote',i===1?'1 kg + 2 kg + 3 kg':i===4?'SAP SU 2000012351':'SU 2000012350');
+ show('intCargo',packed);show('cargoNote',packed);
+ $('intCargo').classList.toggle('filled',forward&&i===1);
+ $('intCargo').classList.toggle('endUse',forward&&i===5);
+ move('intTruck',i===3?849:i>=4?1021:681,244);show('intTruck',i>1&&i<5);show('intLoad',i===3);
+ renderUnits(i,forward);
+}
+function fourthDetails(materials,i=step-3){
+ const raw=inputs.map(r=>'<div class="matrow"><svg viewBox="-38 -76 76 90" aria-hidden="true"><use href="#'+r.symbol+'"/></svg><div><b style="color:'+r.color+'">'+r.id+' · '+r.pack+'</b><span>SU '+r.su+'</span><span>'+(i<1?'200 kg in stock · weigh '+r.kg+' kg':(200-r.kg)+' kg left in the original pack · '+r.kg+' kg weighed')+'</span></div></div>').join('');
+ const notes=[
+ 'The three raw materials are direct components of HEADER-001. This example shows only the materials affected by the proposed change.',
+ 'Create material INT-001 and its BOM with 1 kg of RM-001, 2 kg of RM-002 and 3 kg of RM-003. Replace those components with 6 kg of INT-001 in the bulk BOM.',
+ 'One pallet carries three individual sealed bags. The intermediate represents the group for inventory and batch tracking.',
+ 'Weighing order 10001234 produces INT-001 at Site A. Bulk order 10001235 consumes INT-001 at Site B.',
+ 'At weighing confirmation, the MES consumes the raw materials directly without creating a raw material OHU. The takeout posts goods issue 261 to order 10001234. The bags are physically present while stock creation is pending.',
+ 'The MES generates SU 2000012350 for 6 kg of INT-001 and sends Stock Creation on Process Order to SAP. Batch INT0000001 receives an expiry date derived from the source batches using the existing rules.',
+ 'The stock transport order moves INT-001. The 6 kg remain in SAP stock without an SU during transit. Confirm how the MES tracks the SU across the two sites.',
+ 'SAP receives batch INT0000001 into SU 2000012351 at Site B. The expiry date stays unchanged. Confirm whether the MES keeps the old SU identifier or adopts a new one.',
+ 'This simulation assumes a second takeout of 6 kg of INT-001 against bulk order 10001235. The raw materials were already charged to weighing order 10001234.',
+ 'The intermediate approach retains the raw material takeout at weighing and requires new master data, a separate process order and a stock creation event.'
+ ];
+ const banner=materials?'<b>'+processLabels[i]+' · Site A</b><p>'+(i===0?'600 kg of raw material across three storage units.':'594 kg remain at Site A after weighing. The three portions add up to 6 kg.')+'</p>':'<b>'+fourthStory[step][0]+'</b><p>'+notes[step]+'</p>';
+ const assumptions='<h3>How to read the totals</h3><p>This example uses kg for INT-001, with no weighing losses. Totals include raw materials and the intermediate, including transit. The finished bulk product is outside this count.</p><p>Takeout and stock creation appear as separate steps so you can see both postings. The 6 kg in sealed bags become INT stock only once.</p>';
+ const links='<h3>Link between the orders</h3><p>In this design, the planner manually assigns batch INT0000001 to the INT-001 component on the HEADER-001 process order. This links the weighed group to its intended bulk order.</p>';
+ const questions='<h3>Questions for the workshop</h3><ul><li>How will the MES handle the intermediate SU at shipment and receipt?</li><li>How will the team verify the batch assignment on the bulk order?</li><li>How will the existing expiry rules carry through both orders?</li><li>Can the MES trigger the second takeout at bulk use for INT-001?</li></ul>';
+ put('dtitle',materials?'Material details':'Intermediate material');
+ $('notes').innerHTML='<section>'+banner+'</section>'+(materials?raw+(i>=2?'<h3>INT-001 · Batch INT0000001</h3><p>'+notes[i+3]+'</p>':'')+assumptions:
+ '<h3>Process sequence</h3><ol>'+notes.slice(3,9).map(t=>'<li>'+t+'</li>').join('')+'</ol>'+links+assumptions+questions)+
+ '<button id="return" class="primary">Back to presentation</button>';
+ $('return').onclick=()=>$('drawer').close();
+ $('drawer').showModal();$('drawer').scrollTop=0;
+}
+$('rawBtn').onclick=()=>fourthDetails(true);
+all('.chapters button').forEach(b=>b.onclick=()=>jump(3,Number(b.dataset.p)));
+
 all('nav button').forEach((b,j)=>b.onclick=()=>jump(j));
 all('.switch button').forEach((b,j)=>b.onclick=()=>{receipt=!j;render(false,true)});
 $('next').onclick=advance;$('back').onclick=previous;$('restart').onclick=()=>jump(scenario);
@@ -564,7 +925,7 @@ document.addEventListener('keydown',e=>{
  if($('drawer').open){if(key==='t')$('drawer').close();return}
  if(key==='arrowright'||key==='pagedown'||(key===' '&&e.target===document.body))advance();
  else if(key==='arrowleft'||key==='pageup')previous();
- else if(['1','2','3'].includes(key))jump(Number(key)-1);
+ else if(['1','2','3','4'].includes(key))jump(Number(key)-1);
  else if(key==='r')jump(scenario);
  else if(key==='t')openDetails();
  else if(key==='f')full();else return;
